@@ -1,0 +1,826 @@
+reporting_date,instrument_type,investment_route,gross_purchases_cr,gross_sales_cr,net_investment_cr,net_investment_usd_mn,conversion_rate,is_aggregate
+2026-03-20,AIFs,Primary market & others,0.00,0.00,0.00,0.00,92.4514,false
+2026-03-20,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,92.4514,false
+2026-03-20,AIFs,Sub-total,0.00,0.00,0.00,0.00,92.4514,true
+2026-03-20,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,92.4514,false
+2026-03-20,Debt-FAR,Stock Exchange,832.18,3001.91,-2169.73,-234.69,92.4514,false
+2026-03-20,Debt-FAR,Sub-total,832.18,3001.91,-2169.73,-234.69,92.4514,true
+2026-03-20,Debt-General Limit,Primary market & others,390.00,50.92,339.08,36.68,92.4514,false
+2026-03-20,Debt-General Limit,Stock Exchange,301.90,929.22,-627.32,-67.85,92.4514,false
+2026-03-20,Debt-General Limit,Sub-total,691.90,980.14,-288.24,-31.17,92.4514,true
+2026-03-20,Debt-VRR,Primary market & others,20.00,13.15,6.85,0.74,92.4514,false
+2026-03-20,Debt-VRR,Stock Exchange,74.99,126.12,-51.13,-5.53,92.4514,false
+2026-03-20,Debt-VRR,Sub-total,94.99,139.27,-44.28,-4.79,92.4514,true
+2026-03-20,Equity,Primary market & others,125.54,18.00,107.54,11.63,92.4514,false
+2026-03-20,Equity,Stock Exchange,23627.01,34700.29,-11073.28,-1197.74,92.4514,false
+2026-03-20,Equity,Sub-total,23752.55,34718.29,-10965.74,-1186.11,92.4514,true
+2026-03-20,Hybrid,Primary market & others,197.46,0.00,197.46,21.36,92.4514,false
+2026-03-20,Hybrid,Stock Exchange,51.37,131.78,-80.41,-8.70,92.4514,false
+2026-03-20,Hybrid,Sub-total,248.83,131.78,117.05,12.66,92.4514,true
+2026-03-20,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,92.4514,false
+2026-03-20,Mutual Funds,Equity schemes,8.69,0.68,8.01,0.87,92.4514,false
+2026-03-20,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,92.4514,false
+2026-03-20,Mutual Funds,Other schemes,4.82,77.07,-72.25,-7.81,92.4514,false
+2026-03-20,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,92.4514,false
+2026-03-20,Mutual Funds,Sub-total,13.51,77.75,-64.24,-6.94,92.4514,true
+2026-03-20,Total,Total,25633.96,39049.14,-13415.18,-1451.04,92.4514,true
+2026-03-23,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.3483,false
+2026-03-23,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.3483,false
+2026-03-23,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.3483,true
+2026-03-23,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.3483,false
+2026-03-23,Debt-FAR,Stock Exchange,736.60,1408.43,-671.83,-71.97,93.3483,false
+2026-03-23,Debt-FAR,Sub-total,736.60,1408.43,-671.83,-71.97,93.3483,true
+2026-03-23,Debt-General Limit,Primary market & others,50.03,22.46,27.57,2.95,93.3483,false
+2026-03-23,Debt-General Limit,Stock Exchange,1555.90,557.04,998.86,107.00,93.3483,false
+2026-03-23,Debt-General Limit,Sub-total,1605.93,579.50,1026.43,109.95,93.3483,true
+2026-03-23,Debt-VRR,Primary market & others,0.00,86.36,-86.36,-9.25,93.3483,false
+2026-03-23,Debt-VRR,Stock Exchange,212.28,174.44,37.84,4.05,93.3483,false
+2026-03-23,Debt-VRR,Sub-total,212.28,260.80,-48.52,-5.20,93.3483,true
+2026-03-23,Equity,Primary market & others,1475.63,84.44,1391.19,149.03,93.3483,false
+2026-03-23,Equity,Stock Exchange,28683.44,35624.52,-6941.08,-743.57,93.3483,false
+2026-03-23,Equity,Sub-total,30159.07,35708.96,-5549.89,-594.54,93.3483,true
+2026-03-23,Hybrid,Primary market & others,11.02,0.00,11.02,1.18,93.3483,false
+2026-03-23,Hybrid,Stock Exchange,381.04,251.27,129.77,13.90,93.3483,false
+2026-03-23,Hybrid,Sub-total,392.06,251.27,140.79,15.08,93.3483,true
+2026-03-23,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,93.3483,false
+2026-03-23,Mutual Funds,Equity schemes,38.34,0.01,38.33,4.11,93.3483,false
+2026-03-23,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,93.3483,false
+2026-03-23,Mutual Funds,Other schemes,9.82,0.78,9.04,0.97,93.3483,false
+2026-03-23,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.3483,false
+2026-03-23,Mutual Funds,Sub-total,48.16,0.79,47.37,5.08,93.3483,true
+2026-03-23,Total,Total,33154.10,38209.75,-5055.65,-541.60,93.3483,true
+2026-03-24,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.8980,false
+2026-03-24,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.8980,false
+2026-03-24,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.8980,true
+2026-03-24,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.8980,false
+2026-03-24,Debt-FAR,Stock Exchange,996.78,1692.51,-695.73,-74.09,93.8980,false
+2026-03-24,Debt-FAR,Sub-total,996.78,1692.51,-695.73,-74.09,93.8980,true
+2026-03-24,Debt-General Limit,Primary market & others,4395.61,207.62,4187.99,446.01,93.8980,false
+2026-03-24,Debt-General Limit,Stock Exchange,710.79,525.64,185.15,19.72,93.8980,false
+2026-03-24,Debt-General Limit,Sub-total,5106.40,733.26,4373.14,465.73,93.8980,true
+2026-03-24,Debt-VRR,Primary market & others,1630.00,116.36,1513.64,161.20,93.8980,false
+2026-03-24,Debt-VRR,Stock Exchange,332.91,173.33,159.58,17.00,93.8980,false
+2026-03-24,Debt-VRR,Sub-total,1962.91,289.69,1673.22,178.20,93.8980,true
+2026-03-24,Equity,Primary market & others,159.21,0.26,158.95,16.93,93.8980,false
+2026-03-24,Equity,Stock Exchange,10543.72,22002.09,-11458.37,-1220.30,93.8980,false
+2026-03-24,Equity,Sub-total,10702.93,22002.35,-11299.42,-1203.37,93.8980,true
+2026-03-24,Hybrid,Primary market & others,0.00,0.26,-0.26,-0.03,93.8980,false
+2026-03-24,Hybrid,Stock Exchange,15.19,34.20,-19.01,-2.02,93.8980,false
+2026-03-24,Hybrid,Sub-total,15.19,34.46,-19.27,-2.05,93.8980,true
+2026-03-24,Mutual Funds,Debt schemes,0.00,5.01,-5.01,-0.53,93.8980,false
+2026-03-24,Mutual Funds,Equity schemes,3.15,0.00,3.15,0.34,93.8980,false
+2026-03-24,Mutual Funds,Hybrid schemes,0.47,49.00,-48.53,-5.17,93.8980,false
+2026-03-24,Mutual Funds,Other schemes,2.15,25.88,-23.73,-2.53,93.8980,false
+2026-03-24,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.8980,false
+2026-03-24,Mutual Funds,Sub-total,5.77,79.89,-74.12,-7.89,93.8980,true
+2026-03-24,Total,Total,18789.98,24832.16,-6042.18,-643.47,93.8980,true
+2026-03-25,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.8792,false
+2026-03-25,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.8792,false
+2026-03-25,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.8792,true
+2026-03-25,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.8792,false
+2026-03-25,Debt-FAR,Stock Exchange,619.54,1090.48,-470.94,-50.16,93.8792,false
+2026-03-25,Debt-FAR,Sub-total,619.54,1090.48,-470.94,-50.16,93.8792,true
+2026-03-25,Debt-General Limit,Primary market & others,20.94,456.14,-435.20,-46.36,93.8792,false
+2026-03-25,Debt-General Limit,Stock Exchange,143.77,62.71,81.06,8.63,93.8792,false
+2026-03-25,Debt-General Limit,Sub-total,164.71,518.85,-354.14,-37.73,93.8792,true
+2026-03-25,Debt-VRR,Primary market & others,0.00,76.00,-76.00,-8.10,93.8792,false
+2026-03-25,Debt-VRR,Stock Exchange,237.12,782.40,-545.28,-58.08,93.8792,false
+2026-03-25,Debt-VRR,Sub-total,237.12,858.40,-621.28,-66.18,93.8792,true
+2026-03-25,Equity,Primary market & others,592.45,156.91,435.54,46.39,93.8792,false
+2026-03-25,Equity,Stock Exchange,13385.47,21036.39,-7650.92,-814.97,93.8792,false
+2026-03-25,Equity,Sub-total,13977.92,21193.30,-7215.38,-768.58,93.8792,true
+2026-03-25,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.8792,false
+2026-03-25,Hybrid,Stock Exchange,26.09,179.81,-153.72,-16.37,93.8792,false
+2026-03-25,Hybrid,Sub-total,26.09,179.81,-153.72,-16.37,93.8792,true
+2026-03-25,Mutual Funds,Debt schemes,149.99,5.72,144.27,15.37,93.8792,false
+2026-03-25,Mutual Funds,Equity schemes,30.43,0.02,30.41,3.24,93.8792,false
+2026-03-25,Mutual Funds,Hybrid schemes,0.61,0.00,0.61,0.06,93.8792,false
+2026-03-25,Mutual Funds,Other schemes,27.22,10.65,16.57,1.77,93.8792,false
+2026-03-25,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.8792,false
+2026-03-25,Mutual Funds,Sub-total,208.25,16.39,191.86,20.44,93.8792,true
+2026-03-25,Total,Total,15233.63,23857.23,-8623.60,-918.58,93.8792,true
+2026-03-27,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.9657,false
+2026-03-27,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.9657,false
+2026-03-27,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.9657,true
+2026-03-27,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.9657,false
+2026-03-27,Debt-FAR,Stock Exchange,733.27,1326.55,-593.28,-63.14,93.9657,false
+2026-03-27,Debt-FAR,Sub-total,733.27,1326.55,-593.28,-63.14,93.9657,true
+2026-03-27,Debt-General Limit,Primary market & others,56.76,42.94,13.82,1.47,93.9657,false
+2026-03-27,Debt-General Limit,Stock Exchange,1324.79,1194.97,129.82,13.82,93.9657,false
+2026-03-27,Debt-General Limit,Sub-total,1381.55,1237.91,143.64,15.29,93.9657,true
+2026-03-27,Debt-VRR,Primary market & others,305.84,40.41,265.43,28.25,93.9657,false
+2026-03-27,Debt-VRR,Stock Exchange,534.62,494.01,40.61,4.32,93.9657,false
+2026-03-27,Debt-VRR,Sub-total,840.46,534.42,306.04,32.57,93.9657,true
+2026-03-27,Equity,Primary market & others,324.86,0.00,324.86,34.57,93.9657,false
+2026-03-27,Equity,Stock Exchange,14957.33,16847.82,-1890.49,-201.19,93.9657,false
+2026-03-27,Equity,Sub-total,15282.19,16847.82,-1565.63,-166.62,93.9657,true
+2026-03-27,Hybrid,Primary market & others,2358.05,0.00,2358.05,250.95,93.9657,false
+2026-03-27,Hybrid,Stock Exchange,33.31,35.87,-2.56,-0.27,93.9657,false
+2026-03-27,Hybrid,Sub-total,2391.36,35.87,2355.49,250.68,93.9657,true
+2026-03-27,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,93.9657,false
+2026-03-27,Mutual Funds,Equity schemes,16.89,0.01,16.88,1.80,93.9657,false
+2026-03-27,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,93.9657,false
+2026-03-27,Mutual Funds,Other schemes,0.48,0.74,-0.26,-0.03,93.9657,false
+2026-03-27,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.9657,false
+2026-03-27,Mutual Funds,Sub-total,17.37,0.75,16.62,1.77,93.9657,true
+2026-03-27,Total,Total,20646.20,19983.32,662.88,70.55,93.9657,true
+2026-03-30,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.5988,true
+2026-03-30,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,Debt-FAR,Stock Exchange,2162.58,1371.14,791.44,83.66,94.5988,false
+2026-03-30,Debt-FAR,Sub-total,2162.58,1371.14,791.44,83.66,94.5988,true
+2026-03-30,Debt-General Limit,Primary market & others,614.38,56.08,558.30,59.02,94.5988,false
+2026-03-30,Debt-General Limit,Stock Exchange,481.85,111.96,369.89,39.10,94.5988,false
+2026-03-30,Debt-General Limit,Sub-total,1096.23,168.04,928.19,98.12,94.5988,true
+2026-03-30,Debt-VRR,Primary market & others,63.10,250.43,-187.33,-19.80,94.5988,false
+2026-03-30,Debt-VRR,Stock Exchange,55.20,369.14,-313.94,-33.19,94.5988,false
+2026-03-30,Debt-VRR,Sub-total,118.30,619.57,-501.27,-52.99,94.5988,true
+2026-03-30,Equity,Primary market & others,124.59,0.00,124.59,13.17,94.5988,false
+2026-03-30,Equity,Stock Exchange,21992.77,26082.07,-4089.30,-432.28,94.5988,false
+2026-03-30,Equity,Sub-total,22117.36,26082.07,-3964.71,-419.11,94.5988,true
+2026-03-30,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,Hybrid,Stock Exchange,41.87,25.79,16.08,1.70,94.5988,false
+2026-03-30,Hybrid,Sub-total,41.87,25.79,16.08,1.70,94.5988,true
+2026-03-30,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,Mutual Funds,Equity schemes,19.13,1.02,18.11,1.91,94.5988,false
+2026-03-30,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,Mutual Funds,Other schemes,1.15,0.00,1.15,0.12,94.5988,false
+2026-03-30,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.5988,false
+2026-03-30,Mutual Funds,Sub-total,20.28,1.02,19.26,2.03,94.5988,true
+2026-03-30,Total,Total,25556.62,28267.63,-2711.01,-286.59,94.5988,true
+2026-04-02,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.6543,false
+2026-04-02,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.6543,false
+2026-04-02,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.6543,true
+2026-04-02,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.6543,false
+2026-04-02,Debt-FAR,Stock Exchange,773.39,4291.65,-3518.26,-371.70,94.6543,false
+2026-04-02,Debt-FAR,Sub-total,773.39,4291.65,-3518.26,-371.70,94.6543,true
+2026-04-02,Debt-General Limit,Primary market & others,885.76,89.77,795.99,84.09,94.6543,false
+2026-04-02,Debt-General Limit,Stock Exchange,212.50,521.89,-309.39,-32.69,94.6543,false
+2026-04-02,Debt-General Limit,Sub-total,1098.26,611.66,486.60,51.40,94.6543,true
+2026-04-02,Debt-VRR,Primary market & others,680.45,81.64,598.81,63.26,94.6543,false
+2026-04-02,Debt-VRR,Stock Exchange,188.27,51.59,136.68,14.44,94.6543,false
+2026-04-02,Debt-VRR,Sub-total,868.72,133.23,735.49,77.70,94.6543,true
+2026-04-02,Equity,Primary market & others,552.33,0.00,552.33,58.35,94.6543,false
+2026-04-02,Equity,Stock Exchange,40564.17,60953.73,-20389.56,-2154.11,94.6543,false
+2026-04-02,Equity,Sub-total,41116.50,60953.73,-19837.23,-2095.76,94.6543,true
+2026-04-02,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.6543,false
+2026-04-02,Hybrid,Stock Exchange,63.26,62.14,1.12,0.12,94.6543,false
+2026-04-02,Hybrid,Sub-total,63.26,62.14,1.12,0.12,94.6543,true
+2026-04-02,Mutual Funds,Debt schemes,70.00,0.00,70.00,7.40,94.6543,false
+2026-04-02,Mutual Funds,Equity schemes,30.90,0.00,30.90,3.26,94.6543,false
+2026-04-02,Mutual Funds,Hybrid schemes,0.38,0.00,0.38,0.04,94.6543,false
+2026-04-02,Mutual Funds,Other schemes,1.45,3.18,-1.73,-0.18,94.6543,false
+2026-04-02,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.6543,false
+2026-04-02,Mutual Funds,Sub-total,102.73,3.18,99.55,10.52,94.6543,true
+2026-04-02,Total,Total,44022.86,66055.59,-22032.73,-2327.72,94.6543,true
+2026-04-06,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.2088,false
+2026-04-06,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.2088,false
+2026-04-06,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.2088,true
+2026-04-06,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.2088,false
+2026-04-06,Debt-FAR,Stock Exchange,723.23,5066.60,-4343.37,-465.98,93.2088,false
+2026-04-06,Debt-FAR,Sub-total,723.23,5066.60,-4343.37,-465.98,93.2088,true
+2026-04-06,Debt-General Limit,Primary market & others,393.19,403.90,-10.71,-1.15,93.2088,false
+2026-04-06,Debt-General Limit,Stock Exchange,2.94,844.86,-841.92,-90.33,93.2088,false
+2026-04-06,Debt-General Limit,Sub-total,396.13,1248.76,-852.63,-91.48,93.2088,true
+2026-04-06,Debt-VRR,Primary market & others,764.54,427.77,336.77,36.13,93.2088,false
+2026-04-06,Debt-VRR,Stock Exchange,5.99,518.52,-512.53,-54.99,93.2088,false
+2026-04-06,Debt-VRR,Sub-total,770.53,946.29,-175.76,-18.86,93.2088,true
+2026-04-06,Equity,Primary market & others,99.18,0.00,99.18,10.64,93.2088,false
+2026-04-06,Equity,Stock Exchange,11774.71,21343.50,-9568.79,-1026.60,93.2088,false
+2026-04-06,Equity,Sub-total,11873.89,21343.50,-9469.61,-1015.96,93.2088,true
+2026-04-06,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.2088,false
+2026-04-06,Hybrid,Stock Exchange,40.99,72.01,-31.02,-3.33,93.2088,false
+2026-04-06,Hybrid,Sub-total,40.99,72.01,-31.02,-3.33,93.2088,true
+2026-04-06,Mutual Funds,Debt schemes,5.00,0.00,5.00,0.54,93.2088,false
+2026-04-06,Mutual Funds,Equity schemes,3.67,0.01,3.66,0.39,93.2088,false
+2026-04-06,Mutual Funds,Hybrid schemes,0.00,0.02,-0.02,0.00,93.2088,false
+2026-04-06,Mutual Funds,Other schemes,1.23,8.89,-7.66,-0.82,93.2088,false
+2026-04-06,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.2088,false
+2026-04-06,Mutual Funds,Sub-total,9.90,8.92,0.98,0.11,93.2088,true
+2026-04-06,Total,Total,13814.67,28686.08,-14871.41,-1595.50,93.2088,true
+2026-04-07,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.0591,true
+2026-04-07,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,Debt-FAR,Stock Exchange,847.90,1749.50,-901.60,-96.88,93.0591,false
+2026-04-07,Debt-FAR,Sub-total,847.90,1749.50,-901.60,-96.88,93.0591,true
+2026-04-07,Debt-General Limit,Primary market & others,325.00,5.96,319.04,34.28,93.0591,false
+2026-04-07,Debt-General Limit,Stock Exchange,118.28,1624.67,-1506.39,-161.87,93.0591,false
+2026-04-07,Debt-General Limit,Sub-total,443.28,1630.63,-1187.35,-127.59,93.0591,true
+2026-04-07,Debt-VRR,Primary market & others,28.00,50.99,-22.99,-2.47,93.0591,false
+2026-04-07,Debt-VRR,Stock Exchange,0.00,2623.71,-2623.71,-281.94,93.0591,false
+2026-04-07,Debt-VRR,Sub-total,28.00,2674.70,-2646.70,-284.41,93.0591,true
+2026-04-07,Equity,Primary market & others,5.01,0.00,5.01,0.54,93.0591,false
+2026-04-07,Equity,Stock Exchange,8958.33,17600.09,-8641.76,-928.63,93.0591,false
+2026-04-07,Equity,Sub-total,8963.34,17600.09,-8636.75,-928.09,93.0591,true
+2026-04-07,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,Hybrid,Stock Exchange,14.97,14.63,0.34,0.04,93.0591,false
+2026-04-07,Hybrid,Sub-total,14.97,14.63,0.34,0.04,93.0591,true
+2026-04-07,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,Mutual Funds,Equity schemes,10.66,0.00,10.66,1.15,93.0591,false
+2026-04-07,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,Mutual Funds,Other schemes,0.12,0.61,-0.49,-0.05,93.0591,false
+2026-04-07,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.0591,false
+2026-04-07,Mutual Funds,Sub-total,10.78,0.61,10.17,1.10,93.0591,true
+2026-04-07,Total,Total,10308.27,23670.16,-13361.89,-1435.83,93.0591,true
+2026-04-08,AIFs,Primary market & others,0.00,0.00,0.00,0.00,92.9625,false
+2026-04-08,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,92.9625,false
+2026-04-08,AIFs,Sub-total,0.00,0.00,0.00,0.00,92.9625,true
+2026-04-08,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,92.9625,false
+2026-04-08,Debt-FAR,Stock Exchange,1761.20,2662.39,-901.19,-96.94,92.9625,false
+2026-04-08,Debt-FAR,Sub-total,1761.20,2662.39,-901.19,-96.94,92.9625,true
+2026-04-08,Debt-General Limit,Primary market & others,125.55,8.74,116.81,12.57,92.9625,false
+2026-04-08,Debt-General Limit,Stock Exchange,73.11,1206.26,-1133.15,-121.89,92.9625,false
+2026-04-08,Debt-General Limit,Sub-total,198.66,1215.00,-1016.34,-109.32,92.9625,true
+2026-04-08,Debt-VRR,Primary market & others,2070.00,7.68,2062.32,221.84,92.9625,false
+2026-04-08,Debt-VRR,Stock Exchange,207.90,391.33,-183.43,-19.73,92.9625,false
+2026-04-08,Debt-VRR,Sub-total,2277.90,399.01,1878.89,202.11,92.9625,true
+2026-04-08,Equity,Primary market & others,95.71,0.93,94.78,10.20,92.9625,false
+2026-04-08,Equity,Stock Exchange,9248.60,16153.12,-6904.52,-742.72,92.9625,false
+2026-04-08,Equity,Sub-total,9344.31,16154.05,-6809.74,-732.52,92.9625,true
+2026-04-08,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,92.9625,false
+2026-04-08,Hybrid,Stock Exchange,12.68,29.13,-16.45,-1.77,92.9625,false
+2026-04-08,Hybrid,Sub-total,12.68,29.13,-16.45,-1.77,92.9625,true
+2026-04-08,Mutual Funds,Debt schemes,0.00,135.00,-135.00,-14.52,92.9625,false
+2026-04-08,Mutual Funds,Equity schemes,23.43,0.16,23.27,2.50,92.9625,false
+2026-04-08,Mutual Funds,Hybrid schemes,0.00,1.35,-1.35,-0.15,92.9625,false
+2026-04-08,Mutual Funds,Other schemes,4.14,0.17,3.97,0.43,92.9625,false
+2026-04-08,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,92.9625,false
+2026-04-08,Mutual Funds,Sub-total,27.57,136.68,-109.11,-11.74,92.9625,true
+2026-04-08,Total,Total,13622.32,20596.26,-6973.94,-750.18,92.9625,true
+2026-04-09,AIFs,Primary market & others,0.00,0.00,0.00,0.00,92.5586,false
+2026-04-09,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,92.5586,false
+2026-04-09,AIFs,Sub-total,0.00,0.00,0.00,0.00,92.5586,true
+2026-04-09,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,92.5586,false
+2026-04-09,Debt-FAR,Stock Exchange,3491.69,2716.69,775.00,83.73,92.5586,false
+2026-04-09,Debt-FAR,Sub-total,3491.69,2716.69,775.00,83.73,92.5586,true
+2026-04-09,Debt-General Limit,Primary market & others,0.00,153.33,-153.33,-16.57,92.5586,false
+2026-04-09,Debt-General Limit,Stock Exchange,110.60,706.94,-596.34,-64.43,92.5586,false
+2026-04-09,Debt-General Limit,Sub-total,110.60,860.27,-749.67,-81.00,92.5586,true
+2026-04-09,Debt-VRR,Primary market & others,65.50,7.71,57.79,6.24,92.5586,false
+2026-04-09,Debt-VRR,Stock Exchange,16.32,370.14,-353.82,-38.23,92.5586,false
+2026-04-09,Debt-VRR,Sub-total,81.82,377.85,-296.03,-31.99,92.5586,true
+2026-04-09,Equity,Primary market & others,0.00,60.02,-60.02,-6.48,92.5586,false
+2026-04-09,Equity,Stock Exchange,20151.81,21487.34,-1335.53,-144.29,92.5586,false
+2026-04-09,Equity,Sub-total,20151.81,21547.36,-1395.55,-150.77,92.5586,true
+2026-04-09,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,92.5586,false
+2026-04-09,Hybrid,Stock Exchange,37.04,41.09,-4.05,-0.44,92.5586,false
+2026-04-09,Hybrid,Sub-total,37.04,41.09,-4.05,-0.44,92.5586,true
+2026-04-09,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,92.5586,false
+2026-04-09,Mutual Funds,Equity schemes,4.57,0.14,4.43,0.48,92.5586,false
+2026-04-09,Mutual Funds,Hybrid schemes,0.00,0.35,-0.35,-0.04,92.5586,false
+2026-04-09,Mutual Funds,Other schemes,0.07,0.44,-0.37,-0.04,92.5586,false
+2026-04-09,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,92.5586,false
+2026-04-09,Mutual Funds,Sub-total,4.64,0.93,3.71,0.40,92.5586,true
+2026-04-09,Total,Total,23877.60,25544.19,-1666.59,-180.07,92.5586,true
+2026-04-10,AIFs,Primary market & others,0.00,0.00,0.00,0.00,92.7129,false
+2026-04-10,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,92.7129,false
+2026-04-10,AIFs,Sub-total,0.00,0.00,0.00,0.00,92.7129,true
+2026-04-10,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,92.7129,false
+2026-04-10,Debt-FAR,Stock Exchange,2004.97,1209.76,795.21,85.77,92.7129,false
+2026-04-10,Debt-FAR,Sub-total,2004.97,1209.76,795.21,85.77,92.7129,true
+2026-04-10,Debt-General Limit,Primary market & others,0.00,1.30,-1.30,-0.14,92.7129,false
+2026-04-10,Debt-General Limit,Stock Exchange,336.97,1284.52,-947.55,-102.20,92.7129,false
+2026-04-10,Debt-General Limit,Sub-total,336.97,1285.82,-948.85,-102.34,92.7129,true
+2026-04-10,Debt-VRR,Primary market & others,10.88,0.00,10.88,1.17,92.7129,false
+2026-04-10,Debt-VRR,Stock Exchange,11.23,1261.32,-1250.09,-134.83,92.7129,false
+2026-04-10,Debt-VRR,Sub-total,22.11,1261.32,-1239.21,-133.66,92.7129,true
+2026-04-10,Equity,Primary market & others,0.67,0.00,0.67,0.07,92.7129,false
+2026-04-10,Equity,Stock Exchange,16521.23,18586.11,-2064.88,-222.72,92.7129,false
+2026-04-10,Equity,Sub-total,16521.90,18586.11,-2064.21,-222.65,92.7129,true
+2026-04-10,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,92.7129,false
+2026-04-10,Hybrid,Stock Exchange,20.73,15.09,5.64,0.61,92.7129,false
+2026-04-10,Hybrid,Sub-total,20.73,15.09,5.64,0.61,92.7129,true
+2026-04-10,Mutual Funds,Debt schemes,84.00,0.00,84.00,9.06,92.7129,false
+2026-04-10,Mutual Funds,Equity schemes,56.54,8.48,48.06,5.18,92.7129,false
+2026-04-10,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,92.7129,false
+2026-04-10,Mutual Funds,Other schemes,2.78,0.13,2.65,0.29,92.7129,false
+2026-04-10,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,92.7129,false
+2026-04-10,Mutual Funds,Sub-total,143.32,8.61,134.71,14.53,92.7129,true
+2026-04-10,Total,Total,19050.00,22366.71,-3316.71,-357.74,92.7129,true
+2026-04-13,AIFs,Primary market & others,0.00,0.00,0.00,0.00,92.6492,false
+2026-04-13,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,92.6492,false
+2026-04-13,AIFs,Sub-total,0.00,0.00,0.00,0.00,92.6492,true
+2026-04-13,Debt-FAR,Primary market & others,0.00,1908.96,-1908.96,-206.04,92.6492,false
+2026-04-13,Debt-FAR,Stock Exchange,2841.79,522.63,2319.16,250.32,92.6492,false
+2026-04-13,Debt-FAR,Sub-total,2841.79,2431.59,410.20,44.28,92.6492,true
+2026-04-13,Debt-General Limit,Primary market & others,0.00,59.73,-59.73,-6.45,92.6492,false
+2026-04-13,Debt-General Limit,Stock Exchange,81.94,885.63,-803.69,-86.75,92.6492,false
+2026-04-13,Debt-General Limit,Sub-total,81.94,945.36,-863.42,-93.20,92.6492,true
+2026-04-13,Debt-VRR,Primary market & others,0.00,114.25,-114.25,-12.33,92.6492,false
+2026-04-13,Debt-VRR,Stock Exchange,0.00,283.54,-283.54,-30.60,92.6492,false
+2026-04-13,Debt-VRR,Sub-total,0.00,397.79,-397.79,-42.93,92.6492,true
+2026-04-13,Equity,Primary market & others,2.35,0.00,2.35,0.25,92.6492,false
+2026-04-13,Equity,Stock Exchange,18906.83,17399.81,1507.02,162.66,92.6492,false
+2026-04-13,Equity,Sub-total,18909.18,17399.81,1509.37,162.91,92.6492,true
+2026-04-13,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,92.6492,false
+2026-04-13,Hybrid,Stock Exchange,15.23,13.91,1.32,0.14,92.6492,false
+2026-04-13,Hybrid,Sub-total,15.23,13.91,1.32,0.14,92.6492,true
+2026-04-13,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,92.6492,false
+2026-04-13,Mutual Funds,Equity schemes,13.94,0.01,13.93,1.50,92.6492,false
+2026-04-13,Mutual Funds,Hybrid schemes,0.02,0.00,0.02,0.00,92.6492,false
+2026-04-13,Mutual Funds,Other schemes,18.49,0.63,17.86,1.93,92.6492,false
+2026-04-13,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,92.6492,false
+2026-04-13,Mutual Funds,Sub-total,32.45,0.64,31.81,3.43,92.6492,true
+2026-04-13,Total,Total,21880.59,21189.10,691.49,74.63,92.6492,true
+2026-04-15,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.3684,false
+2026-04-15,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.3684,false
+2026-04-15,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.3684,true
+2026-04-15,Debt-FAR,Primary market & others,0.00,355.80,-355.80,-38.11,93.3684,false
+2026-04-15,Debt-FAR,Stock Exchange,1849.45,919.84,929.61,99.56,93.3684,false
+2026-04-15,Debt-FAR,Sub-total,1849.45,1275.64,573.81,61.45,93.3684,true
+2026-04-15,Debt-General Limit,Primary market & others,0.00,16.84,-16.84,-1.80,93.3684,false
+2026-04-15,Debt-General Limit,Stock Exchange,448.99,1241.68,-792.69,-84.90,93.3684,false
+2026-04-15,Debt-General Limit,Sub-total,448.99,1258.52,-809.53,-86.70,93.3684,true
+2026-04-15,Debt-VRR,Primary market & others,0.00,92.09,-92.09,-9.86,93.3684,false
+2026-04-15,Debt-VRR,Stock Exchange,97.32,392.57,-295.25,-31.62,93.3684,false
+2026-04-15,Debt-VRR,Sub-total,97.32,484.66,-387.34,-41.48,93.3684,true
+2026-04-15,Equity,Primary market & others,31.36,0.00,31.36,3.36,93.3684,false
+2026-04-15,Equity,Stock Exchange,15707.55,17174.35,-1466.80,-157.10,93.3684,false
+2026-04-15,Equity,Sub-total,15738.91,17174.35,-1435.44,-153.74,93.3684,true
+2026-04-15,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.3684,false
+2026-04-15,Hybrid,Stock Exchange,59.84,26.66,33.18,3.55,93.3684,false
+2026-04-15,Hybrid,Sub-total,59.84,26.66,33.18,3.55,93.3684,true
+2026-04-15,Mutual Funds,Debt schemes,2.00,0.00,2.00,0.21,93.3684,false
+2026-04-15,Mutual Funds,Equity schemes,52.63,0.02,52.61,5.63,93.3684,false
+2026-04-15,Mutual Funds,Hybrid schemes,0.02,0.00,0.02,0.00,93.3684,false
+2026-04-15,Mutual Funds,Other schemes,0.45,0.41,0.04,0.00,93.3684,false
+2026-04-15,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.3684,false
+2026-04-15,Mutual Funds,Sub-total,55.10,0.43,54.67,5.84,93.3684,true
+2026-04-15,Total,Total,18249.61,20220.26,-1970.65,-211.08,93.3684,true
+2026-04-16,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.3885,false
+2026-04-16,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.3885,false
+2026-04-16,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.3885,true
+2026-04-16,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.3885,false
+2026-04-16,Debt-FAR,Stock Exchange,1123.26,2234.22,-1110.96,-118.96,93.3885,false
+2026-04-16,Debt-FAR,Sub-total,1123.26,2234.22,-1110.96,-118.96,93.3885,true
+2026-04-16,Debt-General Limit,Primary market & others,0.00,12.50,-12.50,-1.34,93.3885,false
+2026-04-16,Debt-General Limit,Stock Exchange,411.86,704.61,-292.75,-31.35,93.3885,false
+2026-04-16,Debt-General Limit,Sub-total,411.86,717.11,-305.25,-32.69,93.3885,true
+2026-04-16,Debt-VRR,Primary market & others,680.21,34.33,645.88,69.16,93.3885,false
+2026-04-16,Debt-VRR,Stock Exchange,19.11,15.68,3.43,0.37,93.3885,false
+2026-04-16,Debt-VRR,Sub-total,699.32,50.01,649.31,69.53,93.3885,true
+2026-04-16,Equity,Primary market & others,623.14,0.00,623.14,66.73,93.3885,false
+2026-04-16,Equity,Stock Exchange,19482.84,17007.01,2475.83,265.11,93.3885,false
+2026-04-16,Equity,Sub-total,20105.98,17007.01,3098.97,331.84,93.3885,true
+2026-04-16,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.3885,false
+2026-04-16,Hybrid,Stock Exchange,21.77,21.00,0.77,0.08,93.3885,false
+2026-04-16,Hybrid,Sub-total,21.77,21.00,0.77,0.08,93.3885,true
+2026-04-16,Mutual Funds,Debt schemes,60.00,0.00,60.00,6.42,93.3885,false
+2026-04-16,Mutual Funds,Equity schemes,7.81,68.14,-60.33,-6.46,93.3885,false
+2026-04-16,Mutual Funds,Hybrid schemes,2.12,0.00,2.12,0.23,93.3885,false
+2026-04-16,Mutual Funds,Other schemes,3.24,2.07,1.17,0.13,93.3885,false
+2026-04-16,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.3885,false
+2026-04-16,Mutual Funds,Sub-total,73.17,70.21,2.96,0.32,93.3885,true
+2026-04-16,Total,Total,22435.36,20099.56,2335.80,250.12,93.3885,true
+2026-04-17,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.3370,true
+2026-04-17,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,Debt-FAR,Stock Exchange,2886.60,1229.32,1657.28,177.56,93.3370,false
+2026-04-17,Debt-FAR,Sub-total,2886.60,1229.32,1657.28,177.56,93.3370,true
+2026-04-17,Debt-General Limit,Primary market & others,0.00,76.47,-76.47,-8.19,93.3370,false
+2026-04-17,Debt-General Limit,Stock Exchange,565.45,1125.84,-560.39,-60.04,93.3370,false
+2026-04-17,Debt-General Limit,Sub-total,565.45,1202.31,-636.86,-68.23,93.3370,true
+2026-04-17,Debt-VRR,Primary market & others,300.00,7.29,292.71,31.36,93.3370,false
+2026-04-17,Debt-VRR,Stock Exchange,34.37,321.01,-286.64,-30.71,93.3370,false
+2026-04-17,Debt-VRR,Sub-total,334.37,328.30,6.07,0.65,93.3370,true
+2026-04-17,Equity,Primary market & others,162.20,0.00,162.20,17.38,93.3370,false
+2026-04-17,Equity,Stock Exchange,16593.92,15134.74,1459.18,156.33,93.3370,false
+2026-04-17,Equity,Sub-total,16756.12,15134.74,1621.38,173.71,93.3370,true
+2026-04-17,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,Hybrid,Stock Exchange,6.76,11.11,-4.35,-0.47,93.3370,false
+2026-04-17,Hybrid,Sub-total,6.76,11.11,-4.35,-0.47,93.3370,true
+2026-04-17,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,Mutual Funds,Equity schemes,16.25,0.02,16.23,1.74,93.3370,false
+2026-04-17,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,Mutual Funds,Other schemes,2.87,1.82,1.05,0.11,93.3370,false
+2026-04-17,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.3370,false
+2026-04-17,Mutual Funds,Sub-total,19.12,1.84,17.28,1.85,93.3370,true
+2026-04-17,Total,Total,20568.42,17907.62,2660.80,285.07,93.3370,true
+2026-04-20,AIFs,Primary market & others,0.00,0.00,0.00,0.00,92.7235,false
+2026-04-20,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,92.7235,false
+2026-04-20,AIFs,Sub-total,0.00,0.00,0.00,0.00,92.7235,true
+2026-04-20,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,92.7235,false
+2026-04-20,Debt-FAR,Stock Exchange,1584.64,416.02,1168.62,126.03,92.7235,false
+2026-04-20,Debt-FAR,Sub-total,1584.64,416.02,1168.62,126.03,92.7235,true
+2026-04-20,Debt-General Limit,Primary market & others,0.00,408.48,-408.48,-44.05,92.7235,false
+2026-04-20,Debt-General Limit,Stock Exchange,120.15,223.80,-103.65,-11.18,92.7235,false
+2026-04-20,Debt-General Limit,Sub-total,120.15,632.28,-512.13,-55.23,92.7235,true
+2026-04-20,Debt-VRR,Primary market & others,28.32,0.00,28.32,3.05,92.7235,false
+2026-04-20,Debt-VRR,Stock Exchange,376.20,3142.60,-2766.40,-298.35,92.7235,false
+2026-04-20,Debt-VRR,Sub-total,404.52,3142.60,-2738.08,-295.30,92.7235,true
+2026-04-20,Equity,Primary market & others,2.24,0.00,2.24,0.24,92.7235,false
+2026-04-20,Equity,Stock Exchange,17305.92,15239.32,2066.60,222.88,92.7235,false
+2026-04-20,Equity,Sub-total,17308.16,15239.32,2068.84,223.12,92.7235,true
+2026-04-20,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,92.7235,false
+2026-04-20,Hybrid,Stock Exchange,7.39,19.86,-12.47,-1.34,92.7235,false
+2026-04-20,Hybrid,Sub-total,7.39,19.86,-12.47,-1.34,92.7235,true
+2026-04-20,Mutual Funds,Debt schemes,1.50,0.00,1.50,0.16,92.7235,false
+2026-04-20,Mutual Funds,Equity schemes,30.74,0.03,30.71,3.31,92.7235,false
+2026-04-20,Mutual Funds,Hybrid schemes,2.12,0.00,2.12,0.23,92.7235,false
+2026-04-20,Mutual Funds,Other schemes,10.90,1.87,9.03,0.97,92.7235,false
+2026-04-20,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,92.7235,false
+2026-04-20,Mutual Funds,Sub-total,45.26,1.90,43.36,4.67,92.7235,true
+2026-04-20,Total,Total,19470.12,19451.98,18.14,1.95,92.7235,true
+2026-04-21,AIFs,Primary market & others,0.99,0.00,0.99,0.11,93.0681,false
+2026-04-21,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,AIFs,Sub-total,0.99,0.00,0.99,0.11,93.0681,true
+2026-04-21,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,Debt-FAR,Stock Exchange,1163.32,1133.11,30.21,3.25,93.0681,false
+2026-04-21,Debt-FAR,Sub-total,1163.32,1133.11,30.21,3.25,93.0681,true
+2026-04-21,Debt-General Limit,Primary market & others,19.84,78.53,-58.69,-6.31,93.0681,false
+2026-04-21,Debt-General Limit,Stock Exchange,337.47,440.33,-102.86,-11.05,93.0681,false
+2026-04-21,Debt-General Limit,Sub-total,357.31,518.86,-161.55,-17.36,93.0681,true
+2026-04-21,Debt-VRR,Primary market & others,0.00,28.33,-28.33,-3.04,93.0681,false
+2026-04-21,Debt-VRR,Stock Exchange,60.39,13.50,46.89,5.04,93.0681,false
+2026-04-21,Debt-VRR,Sub-total,60.39,41.83,18.56,2.00,93.0681,true
+2026-04-21,Equity,Primary market & others,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,Equity,Stock Exchange,13408.15,12900.77,507.38,54.52,93.0681,false
+2026-04-21,Equity,Sub-total,13408.15,12900.77,507.38,54.52,93.0681,true
+2026-04-21,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,Hybrid,Stock Exchange,13.72,23.89,-10.17,-1.09,93.0681,false
+2026-04-21,Hybrid,Sub-total,13.72,23.89,-10.17,-1.09,93.0681,true
+2026-04-21,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,Mutual Funds,Equity schemes,7.43,0.22,7.21,0.77,93.0681,false
+2026-04-21,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,Mutual Funds,Other schemes,5.74,1.82,3.92,0.42,93.0681,false
+2026-04-21,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.0681,false
+2026-04-21,Mutual Funds,Sub-total,13.17,2.04,11.13,1.19,93.0681,true
+2026-04-21,Total,Total,15017.05,14620.50,396.55,42.62,93.0681,true
+2026-04-22,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.4404,false
+2026-04-22,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.4404,false
+2026-04-22,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.4404,true
+2026-04-22,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,93.4404,false
+2026-04-22,Debt-FAR,Stock Exchange,3320.51,2705.48,615.03,65.82,93.4404,false
+2026-04-22,Debt-FAR,Sub-total,3320.51,2705.48,615.03,65.82,93.4404,true
+2026-04-22,Debt-General Limit,Primary market & others,50.00,15.00,35.00,3.75,93.4404,false
+2026-04-22,Debt-General Limit,Stock Exchange,508.48,611.76,-103.28,-11.05,93.4404,false
+2026-04-22,Debt-General Limit,Sub-total,558.48,626.76,-68.28,-7.30,93.4404,true
+2026-04-22,Debt-VRR,Primary market & others,0.00,42.42,-42.42,-4.54,93.4404,false
+2026-04-22,Debt-VRR,Stock Exchange,9.21,54.17,-44.96,-4.81,93.4404,false
+2026-04-22,Debt-VRR,Sub-total,9.21,96.59,-87.38,-9.35,93.4404,true
+2026-04-22,Equity,Primary market & others,600.00,0.00,600.00,64.21,93.4404,false
+2026-04-22,Equity,Stock Exchange,14437.01,14441.80,-4.79,-0.51,93.4404,false
+2026-04-22,Equity,Sub-total,15037.01,14441.80,595.21,63.70,93.4404,true
+2026-04-22,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,93.4404,false
+2026-04-22,Hybrid,Stock Exchange,11.90,16.37,-4.47,-0.48,93.4404,false
+2026-04-22,Hybrid,Sub-total,11.90,16.37,-4.47,-0.48,93.4404,true
+2026-04-22,Mutual Funds,Debt schemes,102.99,0.00,102.99,11.02,93.4404,false
+2026-04-22,Mutual Funds,Equity schemes,10.56,0.04,10.52,1.13,93.4404,false
+2026-04-22,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,93.4404,false
+2026-04-22,Mutual Funds,Other schemes,1.12,0.00,1.12,0.12,93.4404,false
+2026-04-22,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.4404,false
+2026-04-22,Mutual Funds,Sub-total,114.67,0.04,114.63,12.27,93.4404,true
+2026-04-22,Total,Total,19051.78,17887.04,1164.74,124.66,93.4404,true
+2026-04-23,AIFs,Primary market & others,0.00,0.00,0.00,0.00,93.8351,false
+2026-04-23,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,93.8351,false
+2026-04-23,AIFs,Sub-total,0.00,0.00,0.00,0.00,93.8351,true
+2026-04-23,Debt-FAR,Primary market & others,3.00,0.00,3.00,0.32,93.8351,false
+2026-04-23,Debt-FAR,Stock Exchange,2405.31,501.58,1903.73,202.88,93.8351,false
+2026-04-23,Debt-FAR,Sub-total,2408.31,501.58,1906.73,203.20,93.8351,true
+2026-04-23,Debt-General Limit,Primary market & others,0.00,32.37,-32.37,-3.45,93.8351,false
+2026-04-23,Debt-General Limit,Stock Exchange,364.76,595.83,-231.07,-24.63,93.8351,false
+2026-04-23,Debt-General Limit,Sub-total,364.76,628.20,-263.44,-28.08,93.8351,true
+2026-04-23,Debt-VRR,Primary market & others,0.00,634.49,-634.49,-67.62,93.8351,false
+2026-04-23,Debt-VRR,Stock Exchange,0.00,6.17,-6.17,-0.66,93.8351,false
+2026-04-23,Debt-VRR,Sub-total,0.00,640.66,-640.66,-68.28,93.8351,true
+2026-04-23,Equity,Primary market & others,178.37,0.00,178.37,19.01,93.8351,false
+2026-04-23,Equity,Stock Exchange,14497.08,15925.35,-1428.27,-152.21,93.8351,false
+2026-04-23,Equity,Sub-total,14675.45,15925.35,-1249.90,-133.20,93.8351,true
+2026-04-23,Hybrid,Primary market & others,596.84,0.00,596.84,63.61,93.8351,false
+2026-04-23,Hybrid,Stock Exchange,11.97,37.63,-25.66,-2.73,93.8351,false
+2026-04-23,Hybrid,Sub-total,608.81,37.63,571.18,60.88,93.8351,true
+2026-04-23,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,93.8351,false
+2026-04-23,Mutual Funds,Equity schemes,5.40,0.00,5.40,0.58,93.8351,false
+2026-04-23,Mutual Funds,Hybrid schemes,0.05,0.00,0.05,0.01,93.8351,false
+2026-04-23,Mutual Funds,Other schemes,2.40,1.47,0.93,0.10,93.8351,false
+2026-04-23,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,93.8351,false
+2026-04-23,Mutual Funds,Sub-total,7.85,1.47,6.38,0.69,93.8351,true
+2026-04-23,Total,Total,18065.18,17734.89,330.29,35.21,93.8351,true
+2026-04-24,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.0802,false
+2026-04-24,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.0802,false
+2026-04-24,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.0802,true
+2026-04-24,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.0802,false
+2026-04-24,Debt-FAR,Stock Exchange,3331.96,909.46,2422.50,257.49,94.0802,false
+2026-04-24,Debt-FAR,Sub-total,3331.96,909.46,2422.50,257.49,94.0802,true
+2026-04-24,Debt-General Limit,Primary market & others,0.00,3.79,-3.79,-0.40,94.0802,false
+2026-04-24,Debt-General Limit,Stock Exchange,153.50,232.80,-79.30,-8.43,94.0802,false
+2026-04-24,Debt-General Limit,Sub-total,153.50,236.59,-83.09,-8.83,94.0802,true
+2026-04-24,Debt-VRR,Primary market & others,114.83,6.02,108.81,11.57,94.0802,false
+2026-04-24,Debt-VRR,Stock Exchange,5.05,198.20,-193.15,-20.53,94.0802,false
+2026-04-24,Debt-VRR,Sub-total,119.88,204.22,-84.34,-8.96,94.0802,true
+2026-04-24,Equity,Primary market & others,40.29,0.00,40.29,4.28,94.0802,false
+2026-04-24,Equity,Stock Exchange,12943.63,15453.59,-2509.96,-266.79,94.0802,false
+2026-04-24,Equity,Sub-total,12983.92,15453.59,-2469.67,-262.51,94.0802,true
+2026-04-24,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.0802,false
+2026-04-24,Hybrid,Stock Exchange,18.88,166.68,-147.80,-15.71,94.0802,false
+2026-04-24,Hybrid,Sub-total,18.88,166.68,-147.80,-15.71,94.0802,true
+2026-04-24,Mutual Funds,Debt schemes,5.00,0.00,5.00,0.53,94.0802,false
+2026-04-24,Mutual Funds,Equity schemes,10.80,0.02,10.78,1.15,94.0802,false
+2026-04-24,Mutual Funds,Hybrid schemes,0.01,0.00,0.01,0.00,94.0802,false
+2026-04-24,Mutual Funds,Other schemes,2.33,0.00,2.33,0.25,94.0802,false
+2026-04-24,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.0802,false
+2026-04-24,Mutual Funds,Sub-total,18.14,0.02,18.12,1.93,94.0802,true
+2026-04-24,Total,Total,16626.28,16970.56,-344.28,-36.59,94.0802,true
+2026-04-27,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.2958,true
+2026-04-27,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,Debt-FAR,Stock Exchange,205.72,1936.80,-1731.08,-183.58,94.2958,false
+2026-04-27,Debt-FAR,Sub-total,205.72,1936.80,-1731.08,-183.58,94.2958,true
+2026-04-27,Debt-General Limit,Primary market & others,0.00,46.00,-46.00,-4.88,94.2958,false
+2026-04-27,Debt-General Limit,Stock Exchange,714.04,527.79,186.25,19.75,94.2958,false
+2026-04-27,Debt-General Limit,Sub-total,714.04,573.79,140.25,14.87,94.2958,true
+2026-04-27,Debt-VRR,Primary market & others,1777.35,162.74,1614.61,171.23,94.2958,false
+2026-04-27,Debt-VRR,Stock Exchange,0.00,23.29,-23.29,-2.47,94.2958,false
+2026-04-27,Debt-VRR,Sub-total,1777.35,186.03,1591.32,168.76,94.2958,true
+2026-04-27,Equity,Primary market & others,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,Equity,Stock Exchange,10023.81,18745.46,-8721.65,-924.92,94.2958,false
+2026-04-27,Equity,Sub-total,10023.81,18745.46,-8721.65,-924.92,94.2958,true
+2026-04-27,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,Hybrid,Stock Exchange,32.12,53.62,-21.50,-2.28,94.2958,false
+2026-04-27,Hybrid,Sub-total,32.12,53.62,-21.50,-2.28,94.2958,true
+2026-04-27,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,Mutual Funds,Equity schemes,2.43,0.01,2.42,0.26,94.2958,false
+2026-04-27,Mutual Funds,Hybrid schemes,0.00,59.95,-59.95,-6.36,94.2958,false
+2026-04-27,Mutual Funds,Other schemes,0.06,0.01,0.05,0.01,94.2958,false
+2026-04-27,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.2958,false
+2026-04-27,Mutual Funds,Sub-total,2.49,59.97,-57.48,-6.09,94.2958,true
+2026-04-27,Total,Total,12755.53,21555.67,-8800.14,-933.24,94.2958,true
+2026-04-28,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.2168,false
+2026-04-28,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.2168,false
+2026-04-28,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.2168,true
+2026-04-28,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.2168,false
+2026-04-28,Debt-FAR,Stock Exchange,254.40,845.12,-590.72,-62.70,94.2168,false
+2026-04-28,Debt-FAR,Sub-total,254.40,845.12,-590.72,-62.70,94.2168,true
+2026-04-28,Debt-General Limit,Primary market & others,0.00,15.75,-15.75,-1.67,94.2168,false
+2026-04-28,Debt-General Limit,Stock Exchange,311.32,307.05,4.27,0.45,94.2168,false
+2026-04-28,Debt-General Limit,Sub-total,311.32,322.80,-11.48,-1.22,94.2168,true
+2026-04-28,Debt-VRR,Primary market & others,1105.50,190.27,915.23,97.14,94.2168,false
+2026-04-28,Debt-VRR,Stock Exchange,75.30,79.43,-4.13,-0.44,94.2168,false
+2026-04-28,Debt-VRR,Sub-total,1180.80,269.70,911.10,96.70,94.2168,true
+2026-04-28,Equity,Primary market & others,89.13,12.15,76.98,8.17,94.2168,false
+2026-04-28,Equity,Stock Exchange,11615.65,15880.97,-4265.32,-452.71,94.2168,false
+2026-04-28,Equity,Sub-total,11704.78,15893.12,-4188.34,-444.54,94.2168,true
+2026-04-28,Hybrid,Primary market & others,106.92,0.00,106.92,11.35,94.2168,false
+2026-04-28,Hybrid,Stock Exchange,34.13,58.93,-24.80,-2.63,94.2168,false
+2026-04-28,Hybrid,Sub-total,141.05,58.93,82.12,8.72,94.2168,true
+2026-04-28,Mutual Funds,Debt schemes,0.07,0.00,0.07,0.01,94.2168,false
+2026-04-28,Mutual Funds,Equity schemes,15.54,0.01,15.53,1.65,94.2168,false
+2026-04-28,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.2168,false
+2026-04-28,Mutual Funds,Other schemes,1.25,30.99,-29.74,-3.16,94.2168,false
+2026-04-28,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.2168,false
+2026-04-28,Mutual Funds,Sub-total,16.86,31.00,-14.14,-1.50,94.2168,true
+2026-04-28,Total,Total,13609.21,17420.67,-3811.46,-404.54,94.2168,true
+2026-04-29,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.5210,true
+2026-04-29,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,Debt-FAR,Stock Exchange,2052.85,713.90,1338.95,141.66,94.5210,false
+2026-04-29,Debt-FAR,Sub-total,2052.85,713.90,1338.95,141.66,94.5210,true
+2026-04-29,Debt-General Limit,Primary market & others,0.00,10.00,-10.00,-1.06,94.5210,false
+2026-04-29,Debt-General Limit,Stock Exchange,456.16,549.52,-93.36,-9.88,94.5210,false
+2026-04-29,Debt-General Limit,Sub-total,456.16,559.52,-103.36,-10.94,94.5210,true
+2026-04-29,Debt-VRR,Primary market & others,0.00,83.77,-83.77,-8.86,94.5210,false
+2026-04-29,Debt-VRR,Stock Exchange,35.71,244.86,-209.15,-22.13,94.5210,false
+2026-04-29,Debt-VRR,Sub-total,35.71,328.63,-292.92,-30.99,94.5210,true
+2026-04-29,Equity,Primary market & others,0.57,19.06,-18.49,-1.96,94.5210,false
+2026-04-29,Equity,Stock Exchange,17440.25,19413.63,-1973.38,-208.78,94.5210,false
+2026-04-29,Equity,Sub-total,17440.82,19432.69,-1991.87,-210.74,94.5210,true
+2026-04-29,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,Hybrid,Stock Exchange,64.48,122.69,-58.21,-6.16,94.5210,false
+2026-04-29,Hybrid,Sub-total,64.48,122.69,-58.21,-6.16,94.5210,true
+2026-04-29,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,Mutual Funds,Equity schemes,2.39,7.53,-5.14,-0.54,94.5210,false
+2026-04-29,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,Mutual Funds,Other schemes,1.05,0.87,0.18,0.02,94.5210,false
+2026-04-29,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.5210,false
+2026-04-29,Mutual Funds,Sub-total,3.44,8.40,-4.96,-0.52,94.5210,true
+2026-04-29,Total,Total,20053.46,21165.83,-1112.37,-117.69,94.5210,true
+2026-04-30,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.7870,true
+2026-04-30,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,Debt-FAR,Stock Exchange,2608.82,1351.81,1257.01,132.61,94.7870,false
+2026-04-30,Debt-FAR,Sub-total,2608.82,1351.81,1257.01,132.61,94.7870,true
+2026-04-30,Debt-General Limit,Primary market & others,64.40,101.34,-36.94,-3.90,94.7870,false
+2026-04-30,Debt-General Limit,Stock Exchange,1286.02,973.80,312.22,32.94,94.7870,false
+2026-04-30,Debt-General Limit,Sub-total,1350.42,1075.14,275.28,29.04,94.7870,true
+2026-04-30,Debt-VRR,Primary market & others,70.28,15.00,55.28,5.83,94.7870,false
+2026-04-30,Debt-VRR,Stock Exchange,131.85,0.00,131.85,13.91,94.7870,false
+2026-04-30,Debt-VRR,Sub-total,202.13,15.00,187.13,19.74,94.7870,true
+2026-04-30,Equity,Primary market & others,5.20,75.63,-70.43,-7.43,94.7870,false
+2026-04-30,Equity,Stock Exchange,15631.59,17539.79,-1908.20,-201.31,94.7870,false
+2026-04-30,Equity,Sub-total,15636.79,17615.42,-1978.63,-208.74,94.7870,true
+2026-04-30,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,Hybrid,Stock Exchange,78.51,19.92,58.59,6.18,94.7870,false
+2026-04-30,Hybrid,Sub-total,78.51,19.92,58.59,6.18,94.7870,true
+2026-04-30,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,Mutual Funds,Equity schemes,24.00,0.02,23.98,2.53,94.7870,false
+2026-04-30,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,Mutual Funds,Other schemes,0.02,44.00,-43.98,-4.64,94.7870,false
+2026-04-30,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.7870,false
+2026-04-30,Mutual Funds,Sub-total,24.02,44.02,-20.00,-2.11,94.7870,true
+2026-04-30,Total,Total,19900.69,20121.31,-220.62,-23.28,94.7870,true
+2026-05-04,AIFs,Primary market & others,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,AIFs,Sub-total,0.00,0.00,0.00,0.00,95.2417,true
+2026-05-04,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,Debt-FAR,Stock Exchange,1919.34,240.93,1678.41,176.23,95.2417,false
+2026-05-04,Debt-FAR,Sub-total,1919.34,240.93,1678.41,176.23,95.2417,true
+2026-05-04,Debt-General Limit,Primary market & others,0.00,203.95,-203.95,-21.41,95.2417,false
+2026-05-04,Debt-General Limit,Stock Exchange,492.50,214.20,278.30,29.22,95.2417,false
+2026-05-04,Debt-General Limit,Sub-total,492.50,418.15,74.35,7.81,95.2417,true
+2026-05-04,Debt-VRR,Primary market & others,0.00,70.84,-70.84,-7.44,95.2417,false
+2026-05-04,Debt-VRR,Stock Exchange,1307.09,1631.69,-324.60,-34.08,95.2417,false
+2026-05-04,Debt-VRR,Sub-total,1307.09,1702.53,-395.44,-41.52,95.2417,true
+2026-05-04,Equity,Primary market & others,12.91,1.36,11.55,1.21,95.2417,false
+2026-05-04,Equity,Stock Exchange,15512.66,23548.35,-8035.69,-843.72,95.2417,false
+2026-05-04,Equity,Sub-total,15525.57,23549.71,-8024.14,-842.51,95.2417,true
+2026-05-04,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,Hybrid,Stock Exchange,23.84,33.08,-9.24,-0.97,95.2417,false
+2026-05-04,Hybrid,Sub-total,23.84,33.08,-9.24,-0.97,95.2417,true
+2026-05-04,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,Mutual Funds,Equity schemes,8.06,0.04,8.02,0.84,95.2417,false
+2026-05-04,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,Mutual Funds,Other schemes,1.62,0.05,1.57,0.16,95.2417,false
+2026-05-04,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,95.2417,false
+2026-05-04,Mutual Funds,Sub-total,9.68,0.09,9.59,1.00,95.2417,true
+2026-05-04,Total,Total,19278.02,25944.49,-6666.47,-699.96,95.2417,true
+2026-05-05,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.9432,true
+2026-05-05,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,Debt-FAR,Stock Exchange,517.95,783.09,-265.14,-27.93,94.9432,false
+2026-05-05,Debt-FAR,Sub-total,517.95,783.09,-265.14,-27.93,94.9432,true
+2026-05-05,Debt-General Limit,Primary market & others,0.00,23.19,-23.19,-2.44,94.9432,false
+2026-05-05,Debt-General Limit,Stock Exchange,179.05,94.20,84.85,8.94,94.9432,false
+2026-05-05,Debt-General Limit,Sub-total,179.05,117.39,61.66,6.50,94.9432,true
+2026-05-05,Debt-VRR,Primary market & others,192.40,214.43,-22.03,-2.32,94.9432,false
+2026-05-05,Debt-VRR,Stock Exchange,240.00,99.95,140.05,14.75,94.9432,false
+2026-05-05,Debt-VRR,Sub-total,432.40,314.38,118.02,12.43,94.9432,true
+2026-05-05,Equity,Primary market & others,3.50,0.06,3.44,0.36,94.9432,false
+2026-05-05,Equity,Stock Exchange,20125.62,17156.60,2969.02,312.72,94.9432,false
+2026-05-05,Equity,Sub-total,20129.12,17156.66,2972.46,313.08,94.9432,true
+2026-05-05,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,Hybrid,Stock Exchange,13.60,30.77,-17.17,-1.81,94.9432,false
+2026-05-05,Hybrid,Sub-total,13.60,30.77,-17.17,-1.81,94.9432,true
+2026-05-05,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,Mutual Funds,Equity schemes,38.84,1.05,37.79,3.98,94.9432,false
+2026-05-05,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,Mutual Funds,Other schemes,0.31,0.11,0.20,0.02,94.9432,false
+2026-05-05,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.9432,false
+2026-05-05,Mutual Funds,Sub-total,39.15,1.16,37.99,4.00,94.9432,true
+2026-05-05,Total,Total,21311.27,18403.45,2907.82,306.27,94.9432,true
+2026-05-06,AIFs,Primary market & others,0.00,0.00,0.00,0.00,95.3602,false
+2026-05-06,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,95.3602,false
+2026-05-06,AIFs,Sub-total,0.00,0.00,0.00,0.00,95.3602,true
+2026-05-06,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,95.3602,false
+2026-05-06,Debt-FAR,Stock Exchange,336.83,506.74,-169.91,-17.82,95.3602,false
+2026-05-06,Debt-FAR,Sub-total,336.83,506.74,-169.91,-17.82,95.3602,true
+2026-05-06,Debt-General Limit,Primary market & others,0.00,77.92,-77.92,-8.17,95.3602,false
+2026-05-06,Debt-General Limit,Stock Exchange,17.64,425.44,-407.80,-42.76,95.3602,false
+2026-05-06,Debt-General Limit,Sub-total,17.64,503.36,-485.72,-50.93,95.3602,true
+2026-05-06,Debt-VRR,Primary market & others,0.00,29.29,-29.29,-3.07,95.3602,false
+2026-05-06,Debt-VRR,Stock Exchange,15.35,9.28,6.07,0.64,95.3602,false
+2026-05-06,Debt-VRR,Sub-total,15.35,38.57,-23.22,-2.43,95.3602,true
+2026-05-06,Equity,Primary market & others,4.14,24.59,-20.45,-2.14,95.3602,false
+2026-05-06,Equity,Stock Exchange,10454.53,13853.56,-3399.03,-356.44,95.3602,false
+2026-05-06,Equity,Sub-total,10458.67,13878.15,-3419.48,-358.58,95.3602,true
+2026-05-06,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,95.3602,false
+2026-05-06,Hybrid,Stock Exchange,31.60,49.31,-17.71,-1.86,95.3602,false
+2026-05-06,Hybrid,Sub-total,31.60,49.31,-17.71,-1.86,95.3602,true
+2026-05-06,Mutual Funds,Debt schemes,12.67,0.00,12.67,1.33,95.3602,false
+2026-05-06,Mutual Funds,Equity schemes,11.62,0.06,11.56,1.21,95.3602,false
+2026-05-06,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,95.3602,false
+2026-05-06,Mutual Funds,Other schemes,1.23,0.78,0.45,0.05,95.3602,false
+2026-05-06,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,95.3602,false
+2026-05-06,Mutual Funds,Sub-total,25.52,0.84,24.68,2.59,95.3602,true
+2026-05-06,Total,Total,10885.61,14976.97,-4091.36,-429.03,95.3602,true
+2026-05-07,AIFs,Primary market & others,0.00,0.00,0.00,0.00,95.1643,false
+2026-05-07,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,95.1643,false
+2026-05-07,AIFs,Sub-total,0.00,0.00,0.00,0.00,95.1643,true
+2026-05-07,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,95.1643,false
+2026-05-07,Debt-FAR,Stock Exchange,3018.71,199.28,2819.43,296.27,95.1643,false
+2026-05-07,Debt-FAR,Sub-total,3018.71,199.28,2819.43,296.27,95.1643,true
+2026-05-07,Debt-General Limit,Primary market & others,0.00,97.50,-97.50,-10.25,95.1643,false
+2026-05-07,Debt-General Limit,Stock Exchange,261.59,629.10,-367.51,-38.62,95.1643,false
+2026-05-07,Debt-General Limit,Sub-total,261.59,726.60,-465.01,-48.87,95.1643,true
+2026-05-07,Debt-VRR,Primary market & others,1100.00,16.75,1083.25,113.83,95.1643,false
+2026-05-07,Debt-VRR,Stock Exchange,754.76,926.68,-171.92,-18.07,95.1643,false
+2026-05-07,Debt-VRR,Sub-total,1854.76,943.43,911.33,95.76,95.1643,true
+2026-05-07,Equity,Primary market & others,0.00,42.65,-42.65,-4.48,95.1643,false
+2026-05-07,Equity,Stock Exchange,14755.62,20453.23,-5697.61,-598.71,95.1643,false
+2026-05-07,Equity,Sub-total,14755.62,20495.88,-5740.26,-603.19,95.1643,true
+2026-05-07,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,95.1643,false
+2026-05-07,Hybrid,Stock Exchange,9.36,33.57,-24.21,-2.54,95.1643,false
+2026-05-07,Hybrid,Sub-total,9.36,33.57,-24.21,-2.54,95.1643,true
+2026-05-07,Mutual Funds,Debt schemes,0.00,5.03,-5.03,-0.53,95.1643,false
+2026-05-07,Mutual Funds,Equity schemes,53.01,7.03,45.98,4.83,95.1643,false
+2026-05-07,Mutual Funds,Hybrid schemes,49.00,1.36,47.64,5.01,95.1643,false
+2026-05-07,Mutual Funds,Other schemes,0.02,0.03,-0.01,0.00,95.1643,false
+2026-05-07,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,95.1643,false
+2026-05-07,Mutual Funds,Sub-total,102.03,13.45,88.58,9.31,95.1643,true
+2026-05-07,Total,Total,20002.07,22412.21,-2410.14,-253.26,95.1643,true
+2026-05-08,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.7759,true
+2026-05-08,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,Debt-FAR,Stock Exchange,2371.31,2706.99,-335.68,-35.42,94.7759,false
+2026-05-08,Debt-FAR,Sub-total,2371.31,2706.99,-335.68,-35.42,94.7759,true
+2026-05-08,Debt-General Limit,Primary market & others,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,Debt-General Limit,Stock Exchange,204.26,129.18,75.08,7.92,94.7759,false
+2026-05-08,Debt-General Limit,Sub-total,204.26,129.18,75.08,7.92,94.7759,true
+2026-05-08,Debt-VRR,Primary market & others,799.41,13.78,785.63,82.89,94.7759,false
+2026-05-08,Debt-VRR,Stock Exchange,344.04,344.04,0.00,0.00,94.7759,false
+2026-05-08,Debt-VRR,Sub-total,1143.45,357.82,785.63,82.89,94.7759,true
+2026-05-08,Equity,Primary market & others,157.97,108.48,49.49,5.22,94.7759,false
+2026-05-08,Equity,Stock Exchange,18514.38,18583.69,-69.31,-7.31,94.7759,false
+2026-05-08,Equity,Sub-total,18672.35,18692.17,-19.82,-2.09,94.7759,true
+2026-05-08,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,Hybrid,Stock Exchange,19.11,63.06,-43.95,-4.64,94.7759,false
+2026-05-08,Hybrid,Sub-total,19.11,63.06,-43.95,-4.64,94.7759,true
+2026-05-08,Mutual Funds,Debt schemes,0.00,5.03,-5.03,-0.53,94.7759,false
+2026-05-08,Mutual Funds,Equity schemes,9.21,6.48,2.73,0.29,94.7759,false
+2026-05-08,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,Mutual Funds,Other schemes,0.08,11.72,-11.64,-1.23,94.7759,false
+2026-05-08,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.7759,false
+2026-05-08,Mutual Funds,Sub-total,9.29,23.23,-13.94,-1.47,94.7759,true
+2026-05-08,Total,Total,22419.77,21972.45,447.32,47.19,94.7759,true
+2026-05-11,AIFs,Primary market & others,0.00,0.00,0.00,0.00,94.4365,false
+2026-05-11,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,94.4365,false
+2026-05-11,AIFs,Sub-total,0.00,0.00,0.00,0.00,94.4365,true
+2026-05-11,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,94.4365,false
+2026-05-11,Debt-FAR,Stock Exchange,413.18,402.42,10.76,1.14,94.4365,false
+2026-05-11,Debt-FAR,Sub-total,413.18,402.42,10.76,1.14,94.4365,true
+2026-05-11,Debt-General Limit,Primary market & others,0.00,45.83,-45.83,-4.85,94.4365,false
+2026-05-11,Debt-General Limit,Stock Exchange,669.30,221.55,447.75,47.41,94.4365,false
+2026-05-11,Debt-General Limit,Sub-total,669.30,267.38,401.92,42.56,94.4365,true
+2026-05-11,Debt-VRR,Primary market & others,0.00,85.87,-85.87,-9.09,94.4365,false
+2026-05-11,Debt-VRR,Stock Exchange,0.00,65.23,-65.23,-6.91,94.4365,false
+2026-05-11,Debt-VRR,Sub-total,0.00,151.10,-151.10,-16.00,94.4365,true
+2026-05-11,Equity,Primary market & others,11.15,0.00,11.15,1.18,94.4365,false
+2026-05-11,Equity,Stock Exchange,15401.42,16793.60,-1392.18,-147.42,94.4365,false
+2026-05-11,Equity,Sub-total,15412.57,16793.60,-1381.03,-146.24,94.4365,true
+2026-05-11,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,94.4365,false
+2026-05-11,Hybrid,Stock Exchange,15.25,39.38,-24.13,-2.56,94.4365,false
+2026-05-11,Hybrid,Sub-total,15.25,39.38,-24.13,-2.56,94.4365,true
+2026-05-11,Mutual Funds,Debt schemes,5.50,0.00,5.50,0.58,94.4365,false
+2026-05-11,Mutual Funds,Equity schemes,5.04,1.02,4.02,0.43,94.4365,false
+2026-05-11,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,94.4365,false
+2026-05-11,Mutual Funds,Other schemes,2.64,0.35,2.29,0.24,94.4365,false
+2026-05-11,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,94.4365,false
+2026-05-11,Mutual Funds,Sub-total,13.18,1.37,11.81,1.25,94.4365,true
+2026-05-11,Total,Total,16523.48,17655.25,-1131.77,-119.85,94.4365,true
+2026-05-12,AIFs,Primary market & others,0.00,0.00,0.00,0.00,95.2029,false
+2026-05-12,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,95.2029,false
+2026-05-12,AIFs,Sub-total,0.00,0.00,0.00,0.00,95.2029,true
+2026-05-12,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,95.2029,false
+2026-05-12,Debt-FAR,Stock Exchange,549.29,230.76,318.53,33.45,95.2029,false
+2026-05-12,Debt-FAR,Sub-total,549.29,230.76,318.53,33.45,95.2029,true
+2026-05-12,Debt-General Limit,Primary market & others,0.00,6.62,-6.62,-0.70,95.2029,false
+2026-05-12,Debt-General Limit,Stock Exchange,59.50,124.47,-64.97,-6.82,95.2029,false
+2026-05-12,Debt-General Limit,Sub-total,59.50,131.09,-71.59,-7.52,95.2029,true
+2026-05-12,Debt-VRR,Primary market & others,4.40,0.00,4.40,0.46,95.2029,false
+2026-05-12,Debt-VRR,Stock Exchange,39.97,0.00,39.97,4.20,95.2029,false
+2026-05-12,Debt-VRR,Sub-total,44.37,0.00,44.37,4.66,95.2029,true
+2026-05-12,Equity,Primary market & others,5.49,0.00,5.49,0.58,95.2029,false
+2026-05-12,Equity,Stock Exchange,13047.84,20875.62,-7827.78,-822.22,95.2029,false
+2026-05-12,Equity,Sub-total,13053.33,20875.62,-7822.29,-821.64,95.2029,true
+2026-05-12,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,95.2029,false
+2026-05-12,Hybrid,Stock Exchange,13.53,34.49,-20.96,-2.20,95.2029,false
+2026-05-12,Hybrid,Sub-total,13.53,34.49,-20.96,-2.20,95.2029,true
+2026-05-12,Mutual Funds,Debt schemes,0.00,1.40,-1.40,-0.15,95.2029,false
+2026-05-12,Mutual Funds,Equity schemes,7.30,0.04,7.26,0.76,95.2029,false
+2026-05-12,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,95.2029,false
+2026-05-12,Mutual Funds,Other schemes,0.80,0.71,0.09,0.01,95.2029,false
+2026-05-12,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,95.2029,false
+2026-05-12,Mutual Funds,Sub-total,8.10,2.15,5.95,0.62,95.2029,true
+2026-05-12,Total,Total,13728.12,21274.11,-7545.99,-792.63,95.2029,true
+2026-05-13,AIFs,Primary market & others,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,AIFs,Stock Exchange,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,AIFs,Sub-total,0.00,0.00,0.00,0.00,95.5564,true
+2026-05-13,Debt-FAR,Primary market & others,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,Debt-FAR,Stock Exchange,1183.38,1074.39,108.99,11.41,95.5564,false
+2026-05-13,Debt-FAR,Sub-total,1183.38,1074.39,108.99,11.41,95.5564,true
+2026-05-13,Debt-General Limit,Primary market & others,0.00,12.45,-12.45,-1.30,95.5564,false
+2026-05-13,Debt-General Limit,Stock Exchange,289.04,48.17,240.87,25.21,95.5564,false
+2026-05-13,Debt-General Limit,Sub-total,289.04,60.62,228.42,23.91,95.5564,true
+2026-05-13,Debt-VRR,Primary market & others,0.00,91.67,-91.67,-9.59,95.5564,false
+2026-05-13,Debt-VRR,Stock Exchange,0.00,34.05,-34.05,-3.56,95.5564,false
+2026-05-13,Debt-VRR,Sub-total,0.00,125.72,-125.72,-13.15,95.5564,true
+2026-05-13,Equity,Primary market & others,0.25,5.60,-5.35,-0.56,95.5564,false
+2026-05-13,Equity,Stock Exchange,16452.91,17254.28,-801.37,-83.86,95.5564,false
+2026-05-13,Equity,Sub-total,16453.16,17259.88,-806.72,-84.42,95.5564,true
+2026-05-13,Hybrid,Primary market & others,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,Hybrid,Stock Exchange,968.66,29.56,939.10,98.28,95.5564,false
+2026-05-13,Hybrid,Sub-total,968.66,29.56,939.10,98.28,95.5564,true
+2026-05-13,Mutual Funds,Debt schemes,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,Mutual Funds,Equity schemes,3.43,0.01,3.42,0.36,95.5564,false
+2026-05-13,Mutual Funds,Hybrid schemes,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,Mutual Funds,Other schemes,3.35,4.47,-1.12,-0.12,95.5564,false
+2026-05-13,Mutual Funds,Solution oriented schemes,0.00,0.00,0.00,0.00,95.5564,false
+2026-05-13,Mutual Funds,Sub-total,6.78,4.48,2.30,0.24,95.5564,true
+2026-05-13,Total,Total,18901.02,18554.65,346.37,36.27,95.5564,true
